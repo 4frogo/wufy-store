@@ -1,43 +1,33 @@
 {
-  "updated": "2026-11-29T14:55:30.696373+00:00",
+  "updated": "2026-11-29T22:26:59.372272+00:00",
   "prices": [
+    {
+      "search": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
+      "link": "https://meli.la/2LMdTFf",
+      "price": 38.99,
+      "original_price": 99.8,
+      "discount": 61,
+      "pix_price": 35.09,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
     {
       "search": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
       "link": "https://meli.la/19ErgKc",
-      "price": 88.19,
+      "price": 93.09,
       "original_price": 234.9,
-      "discount": 62,
-      "pix_price": 79.37,
+      "discount": 60,
+      "pix_price": 83.78,
       "installments_qty": 0,
       "installments_amount": 0
     },
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 136.0,
+      "price": 149.92,
       "original_price": 349.9,
-      "discount": 61,
-      "pix_price": 122.4,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-      "link": "https://meli.la/2LMdTFf",
-      "price": 76.9,
-      "original_price": 159.9,
-      "discount": 52,
-      "pix_price": 69.21,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
-      "link": "https://meli.la/19ErgKc",
-      "price": 103.41,
-      "original_price": 206.9,
-      "discount": 50,
-      "pix_price": 93.07,
+      "discount": 57,
+      "pix_price": 134.93,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -62,6 +52,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
+      "link": "https://meli.la/19ErgKc",
+      "price": 114.9,
+      "original_price": 206.9,
+      "discount": 44,
+      "pix_price": 103.41,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
       "link": "https://meli.la/25unFmR",
       "price": 99.9,
@@ -72,34 +72,14 @@
       "installments_amount": 0
     },
     {
-      "search": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 74.9,
-      "original_price": 99.9,
-      "discount": 25,
-      "pix_price": 67.41,
-      "installments_qty": 3,
-      "installments_amount": 24.97
-    },
-    {
-      "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2249.0,
-      "original_price": 2799.0,
-      "discount": 20,
-      "pix_price": 2024.1,
-      "installments_qty": 10,
-      "installments_amount": 224.99
-    },
-    {
-      "search": "Tenis Bota Timberland C2 Adventure Masculino",
+      "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
       "link": "https://meli.la/1RuihHY",
-      "price": 159.9,
-      "original_price": 183.88,
-      "discount": 13,
-      "pix_price": 143.91,
-      "installments_qty": 5,
-      "installments_amount": 31.98
+      "price": 249.88,
+      "original_price": 439.9,
+      "discount": 43,
+      "pix_price": 224.89,
+      "installments_qty": 12,
+      "installments_amount": 24.74
     },
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
@@ -112,14 +92,14 @@
       "installments_amount": 30.12
     },
     {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2094.0,
-      "original_price": 2159.0,
-      "discount": 3,
-      "pix_price": 1884.6,
-      "installments_qty": 12,
-      "installments_amount": 201.29
+      "search": "Creatina Max Titanium Em Pó Sem sabor 300g Creatina 100% Pura Monohidratada",
+      "link": "https://meli.la/25unFmR",
+      "price": 33.27,
+      "original_price": 35.02,
+      "discount": 5,
+      "pix_price": 29.94,
+      "installments_qty": 0,
+      "installments_amount": 0
     }
   ]
 }
