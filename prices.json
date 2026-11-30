@@ -1,16 +1,6 @@
 {
-  "updated": "2026-11-29T22:26:59.372272+00:00",
+  "updated": "2026-11-30T05:45:23.408085+00:00",
   "prices": [
-    {
-      "search": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
-      "link": "https://meli.la/2LMdTFf",
-      "price": 38.99,
-      "original_price": 99.8,
-      "discount": 61,
-      "pix_price": 35.09,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
     {
       "search": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
       "link": "https://meli.la/19ErgKc",
@@ -32,22 +22,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 186.65,
-      "original_price": 365.99,
-      "discount": 49,
-      "pix_price": 167.99,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 203.91,
-      "original_price": 365.9,
-      "discount": 44,
-      "pix_price": 183.52,
+      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+      "link": "https://meli.la/2LMdTFf",
+      "price": 76.9,
+      "original_price": 159.9,
+      "discount": 52,
+      "pix_price": 69.21,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -62,12 +42,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 99.9,
-      "original_price": 179.84,
-      "discount": 44,
-      "pix_price": 89.91,
+      "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 208.71,
+      "original_price": 365.9,
+      "discount": 43,
+      "pix_price": 187.84,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -82,6 +62,36 @@
       "installments_amount": 24.74
     },
     {
+      "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 359.99,
+      "original_price": 413.99,
+      "discount": 13,
+      "pix_price": 323.99,
+      "installments_qty": 12,
+      "installments_amount": 35.22
+    },
+    {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 109.9,
+      "original_price": 126.38,
+      "discount": 13,
+      "pix_price": 98.91,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Max Titanium Em Pó Sem sabor 300g Creatina 100% Pura Monohidratada",
+      "link": "https://meli.la/25unFmR",
+      "price": 35.02,
+      "original_price": 40.27,
+      "discount": 13,
+      "pix_price": 31.52,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 307.91,
@@ -90,16 +100,6 @@
       "pix_price": 277.12,
       "installments_qty": 12,
       "installments_amount": 30.12
-    },
-    {
-      "search": "Creatina Max Titanium Em Pó Sem sabor 300g Creatina 100% Pura Monohidratada",
-      "link": "https://meli.la/25unFmR",
-      "price": 33.27,
-      "original_price": 35.02,
-      "discount": 5,
-      "pix_price": 29.94,
-      "installments_qty": 0,
-      "installments_amount": 0
     }
   ]
 }
