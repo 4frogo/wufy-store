@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:31:44.952846+00:00",
+  "updated": "2026-12-05T10:04:39.144045+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -32,6 +32,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Mini Projetor Portátil Smart 4K Full HD 1080P 12000 Lumens Android 11 Wi-Fi 6 5G Bluetooth 5.0 LED Rotação 180° Correção Automática Cinema em Casa para Filmes Séries e Jogos",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 218.49,
+      "original_price": 399.99,
+      "discount": 45,
+      "pix_price": 196.64,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
       "link": "https://meli.la/19ErgKc",
       "price": 114.9,
@@ -52,44 +62,14 @@
       "installments_amount": 0
     },
     {
-      "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 206.08,
-      "original_price": 349.9,
-      "discount": 41,
-      "pix_price": 185.47,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
       "link": "https://meli.la/1RuihHY",
-      "price": 266.9,
+      "price": 276.9,
       "original_price": 439.9,
-      "discount": 39,
-      "pix_price": 240.21,
+      "discount": 37,
+      "pix_price": 249.21,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Smart TV TCL 75 Polegadas QLED 4K P7L WiFi Bluetooth Google TV HDR10+ 120 Hz VRR AIPQ 75P7L",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 5609.0,
-      "original_price": 8599.0,
-      "discount": 35,
-      "pix_price": 5048.1,
-      "installments_qty": 10,
-      "installments_amount": 560.9
-    },
-    {
-      "search": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 68.9,
-      "original_price": 99.9,
-      "discount": 31,
-      "pix_price": 62.01,
-      "installments_qty": 3,
-      "installments_amount": 22.97
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -112,12 +92,32 @@
       "installments_amount": 276.72
     },
     {
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2086.0,
+      "original_price": 2599.0,
+      "discount": 20,
+      "pix_price": 1877.4,
+      "installments_qty": 10,
+      "installments_amount": 208.7
+    },
+    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "price": 286.9,
+      "price": 296.9,
       "original_price": 349.9,
-      "discount": 18,
-      "pix_price": 258.21,
+      "discount": 15,
+      "pix_price": 267.21,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 34.5,
+      "original_price": 39.67,
+      "discount": 13,
+      "pix_price": 31.05,
       "installments_qty": 0,
       "installments_amount": 0
     }
