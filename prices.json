@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:47:50.740448+00:00",
+  "updated": "2026-12-06T01:26:02.566607+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -72,14 +72,14 @@
       "installments_amount": 27.38
     },
     {
-      "search": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2424.0,
-      "original_price": 3799.0,
-      "discount": 36,
-      "pix_price": 2181.6,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "search": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 68.9,
+      "original_price": 99.9,
+      "discount": 31,
+      "pix_price": 62.01,
+      "installments_qty": 3,
+      "installments_amount": 22.97
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -92,16 +92,6 @@
       "installments_amount": 25.81
     },
     {
-      "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2879.0,
-      "original_price": 3879.0,
-      "discount": 26,
-      "pix_price": 2591.1,
-      "installments_qty": 12,
-      "installments_amount": 276.72
-    },
-    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 299.9,
@@ -110,16 +100,6 @@
       "pix_price": 269.91,
       "installments_qty": 12,
       "installments_amount": 29.34
-    },
-    {
-      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 34.5,
-      "original_price": 39.67,
-      "discount": 13,
-      "pix_price": 31.05,
-      "installments_qty": 0,
-      "installments_amount": 0
     }
   ]
 }
