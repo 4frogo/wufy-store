@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:07:27.709740+00:00",
+  "updated": "2026-12-10T06:03:40.844231+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -14,10 +14,10 @@
     {
       "search": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
       "link": "https://meli.la/19ErgKc",
-      "price": 104.9,
+      "price": 99.65,
       "original_price": 234.9,
-      "discount": 55,
-      "pix_price": 94.41,
+      "discount": 58,
+      "pix_price": 89.69,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -74,12 +74,12 @@
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
       "link": "https://meli.la/1RuihHY",
-      "price": 279.9,
+      "price": 263.11,
       "original_price": 439.9,
-      "discount": 36,
-      "pix_price": 251.91,
-      "installments_qty": 12,
-      "installments_amount": 27.38
+      "discount": 40,
+      "pix_price": 236.8,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -92,16 +92,6 @@
       "installments_amount": 24.74
     },
     {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2069.0,
-      "original_price": 2565.0,
-      "discount": 19,
-      "pix_price": 1862.1,
-      "installments_qty": 12,
-      "installments_amount": 198.95
-    },
-    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 299.9,
@@ -112,14 +102,24 @@
       "installments_amount": 29.34
     },
     {
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2250.0,
+      "original_price": 2587.5,
+      "discount": 13,
+      "pix_price": 2025.0,
+      "installments_qty": 12,
+      "installments_amount": 216.26
+    },
+    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
-      "price": 2599.0,
-      "original_price": 2988.85,
-      "discount": 13,
-      "pix_price": 2339.1,
+      "price": 2532.0,
+      "original_price": 2599.0,
+      "discount": 3,
+      "pix_price": 2278.8,
       "installments_qty": 10,
-      "installments_amount": 259.9
+      "installments_amount": 253.2
     }
   ]
 }
