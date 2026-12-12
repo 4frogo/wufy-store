@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:31:44.855966+00:00",
+  "updated": "2026-12-12T09:05:28.818515+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -12,32 +12,42 @@
       "installments_amount": 0
     },
     {
-      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-      "link": "https://meli.la/2LMdTFf",
-      "price": 68.99,
-      "original_price": 159.9,
-      "discount": 57,
-      "pix_price": 62.09,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
       "link": "https://meli.la/25unFmR",
-      "price": 42.95,
+      "price": 39.9,
       "original_price": 99.5,
-      "discount": 57,
-      "pix_price": 38.66,
+      "discount": 60,
+      "pix_price": 35.91,
       "installments_qty": 0,
       "installments_amount": 0
     },
     {
       "search": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
       "link": "https://meli.la/19ErgKc",
-      "price": 104.9,
+      "price": 99.65,
       "original_price": 234.9,
-      "discount": 55,
-      "pix_price": 94.41,
+      "discount": 58,
+      "pix_price": 89.69,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 78.9,
+      "original_price": 179.84,
+      "discount": 56,
+      "pix_price": 71.01,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+      "link": "https://meli.la/2LMdTFf",
+      "price": 78.9,
+      "original_price": 159.9,
+      "discount": 51,
+      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -58,16 +68,6 @@
       "original_price": 365.99,
       "discount": 45,
       "pix_price": 182.08,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 99.9,
-      "original_price": 179.84,
-      "discount": 44,
-      "pix_price": 89.91,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -94,32 +94,32 @@
     {
       "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
       "link": "https://meli.la/2u6hu7K",
-      "price": 1883.0,
+      "price": 1869.0,
       "original_price": 2599.0,
       "discount": 28,
-      "pix_price": 1694.7,
+      "pix_price": 1682.1,
       "installments_qty": 12,
-      "installments_amount": 180.99
+      "installments_amount": 179.64
     },
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "price": 299.9,
+      "price": 289.9,
       "original_price": 349.9,
-      "discount": 14,
-      "pix_price": 269.91,
+      "discount": 17,
+      "pix_price": 260.91,
       "installments_qty": 12,
-      "installments_amount": 29.34
+      "installments_amount": 28.36
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
-      "price": 2531.0,
-      "original_price": 2599.0,
-      "discount": 3,
-      "pix_price": 2277.9,
+      "price": 2598.0,
+      "original_price": 2987.7,
+      "discount": 13,
+      "pix_price": 2338.2,
       "installments_qty": 10,
-      "installments_amount": 253.18
+      "installments_amount": 259.9
     }
   ]
 }
