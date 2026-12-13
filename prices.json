@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:05:28.818515+00:00",
+  "updated": "2026-12-13T01:46:10.753457+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -8,26 +8,6 @@
       "original_price": 349.9,
       "discount": 61,
       "pix_price": 123.21,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 39.9,
-      "original_price": 99.5,
-      "discount": 60,
-      "pix_price": 35.91,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
-      "link": "https://meli.la/19ErgKc",
-      "price": 99.65,
-      "original_price": 234.9,
-      "discount": 58,
-      "pix_price": 89.69,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -62,24 +42,34 @@
       "installments_amount": 0
     },
     {
+      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 41.38,
+      "original_price": 78.9,
+      "discount": 48,
+      "pix_price": 37.24,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
-      "price": 202.31,
+      "price": 197.91,
       "original_price": 365.99,
-      "discount": 45,
-      "pix_price": 182.08,
+      "discount": 46,
+      "pix_price": 178.12,
       "installments_qty": 0,
       "installments_amount": 0
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
-      "price": 219.9,
+      "price": 202.31,
       "original_price": 365.9,
-      "discount": 40,
-      "pix_price": 197.91,
-      "installments_qty": 12,
-      "installments_amount": 21.77
+      "discount": 45,
+      "pix_price": 182.08,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
@@ -92,16 +82,6 @@
       "installments_amount": 27.38
     },
     {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 1869.0,
-      "original_price": 2599.0,
-      "discount": 28,
-      "pix_price": 1682.1,
-      "installments_qty": 12,
-      "installments_amount": 179.64
-    },
-    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 289.9,
@@ -112,14 +92,34 @@
       "installments_amount": 28.36
     },
     {
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2149.0,
+      "original_price": 2599.0,
+      "discount": 17,
+      "pix_price": 1934.1,
+      "installments_qty": 12,
+      "installments_amount": 206.55
+    },
+    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
-      "price": 2598.0,
-      "original_price": 2987.7,
-      "discount": 13,
-      "pix_price": 2338.2,
+      "price": 2239.0,
+      "original_price": 2599.0,
+      "discount": 14,
+      "pix_price": 2015.1,
       "installments_qty": 10,
-      "installments_amount": 259.9
+      "installments_amount": 224.0
+    },
+    {
+      "search": "Lavado Alta Pressão Portátil Recarregável Sem Fio Bivolt",
+      "link": "https://meli.la/19ErgKc",
+      "price": 105.99,
+      "original_price": 121.89,
+      "discount": 13,
+      "pix_price": 95.39,
+      "installments_qty": 0,
+      "installments_amount": 0
     }
   ]
 }
