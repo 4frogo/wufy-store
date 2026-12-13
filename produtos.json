@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-13T01:46:10.753144+00:00",
+  "updated": "2026-12-13T15:24:03.259382+00:00",
   "products": [
+    {
+      "title": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
+      "link": "https://meli.la/19ErgKc",
+      "productUrl": "https://www.mercadolivre.com.br/lavadora-lava-jato-portatil-pressao-2-baterias-maleta/up/MLBU5613159898?matt_event_ts=1797175353755&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=c888227f-6fcb-4d82-adfd-c02df450e077#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=de4f1789-46e5-40b4-9d3a-eaf7c8af9c7a&tracking_id=1572db9c-cb9e-452a-9b45-992694283019&wid=MLB5426811831&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=eb2f58a7-5ad7-4ecc-baa8-93407fae372f",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_983982-MLB120309115867_102026-T.webp",
+      "mlProductId": "",
+      "mlItemId": "MLB5426811831",
+      "price": 93.99,
+      "original_price": 249.9,
+      "installments_qty": 0,
+      "installments_amount": 0,
+      "discount": 62,
+      "pix_price": 84.59
+    },
     {
       "title": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "productUrl": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/MLB40182826?matt_event_ts=1797126274897&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=97ef809f-45af-464d-ba22-05b892ad0fd7#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0d8b66eb-4092-414c-b99d-0d2e0db99d6a&tracking_id=d460659b-a40f-404b-972c-bec45da01c33&wid=MLB5052099634&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=710e9e38-8f01-4eea-b8ba-b49ce147cdd3",
+      "productUrl": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/MLB40182826?matt_event_ts=1797175351743&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=39bb4e9d-8ef3-4e5c-80e2-e33a7aa93f43#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=e8546a47-7695-46ad-8aa9-0cdcc6bd8139&tracking_id=6313a7e5-98ee-489d-8799-52051ed2a3a2&wid=MLB5052099634&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=7b787722-929d-4006-b2ab-f908f86d154b",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_827032-MLA100010410071_122025-V.webp",
       "mlProductId": "MLB40182826",
       "mlItemId": "MLB5052099634",
@@ -16,23 +30,9 @@
       "pix_price": 123.21
     },
     {
-      "title": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "productUrl": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concetrado-em-po-sabor-chocolate-x-1kg/p/MLB6087972?matt_event_ts=1797126279299&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=e85bb80c-0faa-493c-a0f0-d79232a1b77f#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=4064f837-f34c-4387-aa14-bd3406395749&tracking_id=2a4b2155-f3d5-469a-a14e-9565add61908&wid=MLB2173022623&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=0a6660a1-83fe-4950-b91d-13df4e7a7c0d",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_811723-MLA116971940367_082026-V.webp",
-      "mlProductId": "MLB6087972",
-      "mlItemId": "MLB2173022623",
-      "price": 78.9,
-      "original_price": 179.84,
-      "installments_qty": 0,
-      "installments_amount": 0,
-      "discount": 56,
-      "pix_price": 71.01
-    },
-    {
       "title": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "productUrl": "https://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/MLB25929487?matt_event_ts=1797126274897&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=d062926e-600f-42d1-a9a7-4dc43d9f7357#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=coldstart_low_exposition&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=873fd031-7a7d-4d40-a879-b9ee1711f597&tracking_id=d460659b-a40f-404b-972c-bec45da01c33&wid=MLB4812130742&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=206a3217-c7b1-4701-aad8-49a42559b51d",
+      "productUrl": "https://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/MLB25929487?matt_event_ts=1797175351744&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=3cf5b90d-9b37-4d6b-832d-c9f220a18b8b#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=coldstart_low_exposition&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=0ee75f2a-f29d-4c33-ba65-f60e33feb8c9&tracking_id=6313a7e5-98ee-489d-8799-52051ed2a3a2&wid=MLB4812130742&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=bb184824-dc34-4786-bb9b-3f05cdb2ce62",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-T.webp",
       "mlProductId": "MLB25929487",
       "mlItemId": "MLB4812130742",
@@ -46,7 +46,7 @@
     {
       "title": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
       "link": "https://meli.la/19ErgKc",
-      "productUrl": "https://www.mercadolivre.com.br/lavadora-lava-jato-portatil-pressao-2-baterias-maleta/up/MLBU605239077?pdp_filters=item_id%3AMLB3621404839&matt_event_ts=1797126277115&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=9e7cef6b-ffd8-4d14-a60c-889404b7ebaa#polycard_client=recommendations_home_affiliate-profile&wid=MLB3621404839&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=ec36dae9-e355-4e7b-a6d1-c561970f425c&tracking_id=6b044b71-d727-4c56-92a6-975d10f79319&c_id=/home/card-featured/element&c_uid=a6e8795d-8f67-4a2d-be90-7ff5967220fd",
+      "productUrl": "https://www.mercadolivre.com.br/lavadora-lava-jato-portatil-pressao-2-baterias-maleta/up/MLBU605239077?pdp_filters=item_id%3AMLB3621404839&matt_event_ts=1797175353755&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=8cc20424-68f2-4460-9274-d3cea0aa1a0c#polycard_client=recommendations_home_affiliate-profile&wid=MLB3621404839&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=e06728c8-cbc2-489e-8a43-45b8e2c84a2a&tracking_id=1572db9c-cb9e-452a-9b45-992694283019&c_id=/home/card-featured/element&c_uid=f0ec0ea1-3cfc-4401-aada-ece2ffe82b4d",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_710675-MLB89102120983_082025-V.webp",
       "mlProductId": "",
       "mlItemId": "MLB3621404839",
@@ -60,7 +60,7 @@
     {
       "title": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
       "link": "https://meli.la/25unFmR",
-      "productUrl": "https://www.mercadolivre.com.br/creatina-max-titanium-300g-100-pura-monohidratada-sem-sabor/p/MLB6104856?matt_event_ts=1797126279299&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=1b2b4580-f230-4855-9cf9-bd7966a1dc92#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=651d30a0-dcff-4e2b-a8bd-a1fe00992725&tracking_id=2a4b2155-f3d5-469a-a14e-9565add61908&wid=MLB2190421684&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=804d9c2f-ff67-43ff-abee-8b95ad14d635",
+      "productUrl": "https://www.mercadolivre.com.br/creatina-max-titanium-300g-100-pura-monohidratada-sem-sabor/p/MLB6104856?matt_event_ts=1797175355824&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=d615d7cf-dbc5-4663-9b74-643cca4da268#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=cb7bfb41-6e82-45f9-adc6-ad4ee11d1fa7&tracking_id=661d5da2-a84f-49e1-8a32-ae0a1840306b&wid=MLB2190421684&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=10c3a044-35d7-415a-a20f-521f4fea9ee7",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_920350-MLA113966831509_062026-T.webp",
       "mlProductId": "MLB6104856",
       "mlItemId": "MLB2190421684",
@@ -74,7 +74,7 @@
     {
       "title": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
-      "productUrl": "https://www.mercadolivre.com.br/projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-lumens-full-hd-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini/p/MLB59660744?matt_event_ts=1797126272677&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=214e1eb4-748e-4744-bb2a-dcedece0c01a#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=22b4e396-a1b1-492d-92b5-cf89289a3619&tracking_id=d777f335-daa8-4f6f-8537-f0ae1b49f043&wid=MLB7606575730&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=bb18baae-bf42-40de-bbaf-27fffc2c3f04",
+      "productUrl": "https://www.mercadolivre.com.br/projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-lumens-full-hd-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini/p/MLB59660744?matt_event_ts=1797175349671&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=fe352fbf-b13e-4cd4-bb8f-33e1af2afb9e#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=coldstart_low_exposition&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=e8ef9051-5c21-4455-bdc1-dc3b855fbd19&tracking_id=1a0846cf-ec0e-4c06-b40f-18f218a449e8&wid=MLB7606575730&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=28156808-5f88-4075-9d37-9f2e7af254f9",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_784663-MLA117801956087_092026-T.webp",
       "mlProductId": "MLB59660744",
       "mlItemId": "MLB7606575730",
@@ -88,7 +88,7 @@
     {
       "title": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
-      "productUrl": "https://www.mercadolivre.com.br/projetor-hy320-davely-smart-tv-android-wifi-6-390-ansi-lumens-full-hd-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini/p/MLB48959123?pdp_filters=item_id%3AMLB4510325461&matt_event_ts=1797126272677&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=f78d981f-65f5-4837-8299-77cc43b09492#polycard_client=recommendations_home_affiliate-profile&wid=MLB4510325461&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=beee448d-fb95-43aa-bf19-d66bc619563f&tracking_id=d777f335-daa8-4f6f-8537-f0ae1b49f043&c_id=/home/card-featured/element&c_uid=7e941a65-3ec5-47e3-83d3-48d072515c62",
+      "productUrl": "https://www.mercadolivre.com.br/projetor-hy320-davely-smart-tv-android-wifi-6-390-ansi-lumens-full-hd-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini/p/MLB48959123?pdp_filters=item_id%3AMLB4510325461&matt_event_ts=1797175349671&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=f209458b-f2a5-45c6-acab-19745d2761b9#polycard_client=recommendations_home_affiliate-profile&wid=MLB4510325461&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=da036e5e-646d-451b-9898-033a6bb6bb68&tracking_id=1a0846cf-ec0e-4c06-b40f-18f218a449e8&c_id=/home/card-featured/element&c_uid=9a72980f-0f6e-4d89-bd5d-efb1492bcb20",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_898231-MLA112356757992_062026-V.webp",
       "mlProductId": "MLB48959123",
       "mlItemId": "MLB4510325461",
@@ -100,9 +100,23 @@
       "pix_price": 182.08
     },
     {
+      "title": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "productUrl": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concetrado-em-po-sabor-chocolate-x-1kg/p/MLB6087972?matt_event_ts=1797175355823&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=53d31fa1-15d9-46c8-a0bb-9424a49d76ef#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=22296874-6b34-45ff-b4cf-8693b0bee9c5&tracking_id=661d5da2-a84f-49e1-8a32-ae0a1840306b&wid=MLB2173022623&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=3adae44b-8111-4790-bfba-60183ecc4472",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_811723-MLA116971940367_082026-V.webp",
+      "mlProductId": "MLB6087972",
+      "mlItemId": "MLB2173022623",
+      "price": 99.9,
+      "original_price": 179.84,
+      "installments_qty": 0,
+      "installments_amount": 0,
+      "discount": 44,
+      "pix_price": 89.91
+    },
+    {
       "title": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
       "link": "https://meli.la/1RuihHY",
-      "productUrl": "https://produto.mercadolivre.com.br/MLB-5058572138-bota-bull-terrier-sparks-masculina-couro-original-trilha-it-_JM?searchVariation=184838714919&matt_event_ts=1797126281489&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=d8dbbacf-ba26-4076-9bc6-08d427432757#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=coldstart_low_exposition&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=931af3d1-b319-4e69-a149-63ee8e7f0020&tracking_id=ea345f9e-1d6a-4f99-a27f-0e5a28c777b4&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=4182e440-4895-4d1f-88d4-f57724098f05",
+      "productUrl": "https://produto.mercadolivre.com.br/MLB-5058572138-bota-bull-terrier-sparks-masculina-couro-original-trilha-it-_JM?searchVariation=184838714919&matt_event_ts=1797175357848&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=d78a21a7-20fe-497f-bfa2-08b735e7ccf5#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=ca1a148c-5169-4730-9e49-05a415723ee0&tracking_id=7a3d2cd5-b4ea-414a-86cd-e8340d9da171&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=d955e83d-3198-43b2-9c63-5244f5eb286a",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_856379-MLB119040285504_112026-T-bota-bull-terrier-sparks-masculina-couro-original-trilha-it.webp",
       "mlProductId": "",
       "mlItemId": "MLB5058572138",
@@ -116,35 +130,21 @@
     {
       "title": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "productUrl": "https://produto.mercadolivre.com.br/MLB-2941304516-bota-bull-terrier-bruce-masculina-original-couro-resistente-_JM?searchVariation=175747971238&matt_event_ts=1797126281489&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=30f165a1-295e-4d4f-97a7-4a51ec6bb844#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=5fbfe026-aa57-4255-aa91-68a0e6ec0c27&tracking_id=ea345f9e-1d6a-4f99-a27f-0e5a28c777b4&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=fb3ec6ec-809d-47b5-b7e8-2f4252070145",
+      "productUrl": "https://produto.mercadolivre.com.br/MLB-2941304516-bota-bull-terrier-bruce-masculina-original-couro-resistente-_JM?searchVariation=175747971238&matt_event_ts=1797175357848&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=b5001513-398a-45eb-9856-5e3ad69c36d8#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3326a20b-22aa-4eaa-a8bf-cd6bab2c69e3&tracking_id=7a3d2cd5-b4ea-414a-86cd-e8340d9da171&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=de5c4e19-7d45-4128-93d5-177510559bf9",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_746817-MLB120736242547_112026-V-bota-bull-terrier-bruce-masculina-original-couro-resistente.webp",
       "mlProductId": "",
       "mlItemId": "MLB2941304516",
-      "price": 289.9,
+      "price": 299.9,
       "original_price": 349.9,
       "installments_qty": 12,
-      "installments_amount": 28.36,
-      "discount": 17,
-      "pix_price": 260.91
-    },
-    {
-      "title": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "productUrl": "https://www.mercadolivre.com.br/smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz/p/MLB78851940?matt_event_ts=1797126283661&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=a8541f39-9b44-4756-842f-4480f5ecc14e#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=coldstart_low_exposition&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=cd25c9bf-93a7-4fbf-a535-ee1e0dbee235&tracking_id=25d9fc77-4a7c-49f8-9df5-6bfa2a49db34&wid=MLB5256099805&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=6ca4dc74-2a0f-4c6b-9389-ffdc1896583a",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_817676-MLA115644044060_092026-T.webp",
-      "mlProductId": "MLB78851940",
-      "mlItemId": "MLB5256099805",
-      "price": 2149.0,
-      "original_price": 2599.0,
-      "installments_qty": 12,
-      "installments_amount": 206.55,
-      "discount": 17,
-      "pix_price": 1934.1
+      "installments_amount": 29.34,
+      "discount": 14,
+      "pix_price": 269.91
     },
     {
       "title": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
-      "productUrl": "https://www.mercadolivre.com.br/smart-tv-aoc-led-50-4k-wi-fi-roku-tv-50u704578g/p/MLB51202548?matt_event_ts=1797126283661&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=9dbc0538-4c85-490c-9c95-36da5437a864#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=9e22b904-99c8-4175-8296-1add4017f256&tracking_id=25d9fc77-4a7c-49f8-9df5-6bfa2a49db34&wid=MLB6955410662&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=da83299a-bbff-430c-a62f-43ba234ada5a",
+      "productUrl": "https://www.mercadolivre.com.br/smart-tv-aoc-led-50-4k-wi-fi-roku-tv-50u704578g/p/MLB51202548?matt_event_ts=1797175359870&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=8afb6973-3075-4ffc-9a73-1bc6b9eef9ee#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=b61f60b9-6473-43e2-9ee4-b5a7bd80de8b&tracking_id=5c0ba378-e0cc-4b92-b9a5-bad2fb4bbddb&wid=MLB6955410662&sid=recommendations-landings-me&c_id=/home/card-featured/element&c_uid=30b4cf68-8ce0-4f4c-8ffe-e3af6f8f4674",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_802428-MLA113346695838_072026-V.webp",
       "mlProductId": "MLB51202548",
       "mlItemId": "MLB6955410662",
@@ -156,18 +156,18 @@
       "pix_price": 2015.1
     },
     {
-      "title": "Lavado Alta Pressão Portátil Recarregável Sem Fio Bivolt",
-      "link": "https://meli.la/19ErgKc",
-      "productUrl": "https://www.mercadolivre.com.br/lavado-alta-pressao-portatil-recarregavel-sem-fio-bivolt/p/MLB51245631?matt_event_ts=1797126277116&matt_d2id=dda0c278-3420-4ed1-83b7-c678bb74ff86&matt_tracing_id=a01bb1d6-3058-4125-b499-e38bcbfb1575#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=c201154e-c53f-4629-bba4-ea0f8842f937&tracking_id=6b044b71-d727-4c56-92a6-975d10f79319&wid=MLB5966150302&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=00c5e68e-7f82-4b01-a8b0-4231e5ccc3e0",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_655781-MLA99436995316_112025-T.webp",
-      "mlProductId": "MLB51245631",
-      "mlItemId": "MLB5966150302",
-      "price": 105.99,
-      "original_price": 121.89,
-      "installments_qty": 0,
-      "installments_amount": 0,
-      "discount": 13,
-      "pix_price": 95.39
+      "title": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "productUrl": "https://www.mercadolivre.com.br/smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz/p/MLB78851940?matt_event_ts=1797175359870&matt_d2id=0fe65c94-877d-43ae-8331-379c416b9682&matt_tracing_id=b77f2278-cac7-464c-a404-9fcf7ad47f55#polycard_client=recommendations_home_affiliate_profile_v2p-recommendations&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=fallback_organicos_deduplication&reco_client=home_affiliate_profile_v2p-recommendations&matt_tool_id=68162508&reco_item_pos=0&source=affiliate-profile&reco_backend_type=low_level&reco_id=9bb1b552-af66-45f0-8366-b24002a67cc8&tracking_id=5c0ba378-e0cc-4b92-b9a5-bad2fb4bbddb&wid=MLB5256099805&sid=recos&c_id=/home/affiliate-profile-recommendations/element&c_uid=4411394f-8da6-4bf4-9712-a0306f675b56",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_817676-MLA115644044060_092026-T.webp",
+      "mlProductId": "MLB78851940",
+      "mlItemId": "MLB5256099805",
+      "price": 2237.0,
+      "original_price": 2599.0,
+      "installments_qty": 12,
+      "installments_amount": 215.02,
+      "discount": 14,
+      "pix_price": 2013.3
     }
   ]
 }

@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-13T01:46:10.753457+00:00",
+  "updated": "2026-12-13T15:24:03.259850+00:00",
   "prices": [
+    {
+      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
+      "link": "https://meli.la/19ErgKc",
+      "price": 93.99,
+      "original_price": 249.9,
+      "discount": 62,
+      "pix_price": 84.59,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
@@ -8,16 +18,6 @@
       "original_price": 349.9,
       "discount": 61,
       "pix_price": 123.21,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 78.9,
-      "original_price": 179.84,
-      "discount": 56,
-      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -72,6 +72,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 99.9,
+      "original_price": 179.84,
+      "discount": 44,
+      "pix_price": 89.91,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
       "link": "https://meli.la/1RuihHY",
       "price": 279.9,
@@ -84,22 +94,12 @@
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "price": 289.9,
+      "price": 299.9,
       "original_price": 349.9,
-      "discount": 17,
-      "pix_price": 260.91,
+      "discount": 14,
+      "pix_price": 269.91,
       "installments_qty": 12,
-      "installments_amount": 28.36
-    },
-    {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2149.0,
-      "original_price": 2599.0,
-      "discount": 17,
-      "pix_price": 1934.1,
-      "installments_qty": 12,
-      "installments_amount": 206.55
+      "installments_amount": 29.34
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
@@ -112,14 +112,14 @@
       "installments_amount": 224.0
     },
     {
-      "search": "Lavado Alta Pressão Portátil Recarregável Sem Fio Bivolt",
-      "link": "https://meli.la/19ErgKc",
-      "price": 105.99,
-      "original_price": 121.89,
-      "discount": 13,
-      "pix_price": 95.39,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2237.0,
+      "original_price": 2599.0,
+      "discount": 14,
+      "pix_price": 2013.3,
+      "installments_qty": 12,
+      "installments_amount": 215.02
     }
   ]
 }
