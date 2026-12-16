@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16T09:42:54.690241+00:00",
+  "updated": "2026-12-16T19:46:48.750620+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 149.92,
+      "price": 136.9,
       "original_price": 349.9,
-      "discount": 57,
-      "pix_price": 134.93,
+      "discount": 61,
+      "pix_price": 123.21,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -52,6 +52,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
+      "link": "https://meli.la/19ErgKc",
+      "price": 172.98,
+      "original_price": 279.0,
+      "discount": 38,
+      "pix_price": 155.68,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
       "link": "https://meli.la/1yBfiUy",
       "price": 239.99,
@@ -82,24 +92,24 @@
       "installments_amount": 216.25
     },
     {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2165.0,
-      "original_price": 2599.0,
-      "discount": 17,
-      "pix_price": 1948.5,
+      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
+      "link": "https://meli.la/1RuihHY",
+      "price": 343.91,
+      "original_price": 399.9,
+      "discount": 14,
+      "pix_price": 309.52,
       "installments_qty": 12,
-      "installments_amount": 208.1
+      "installments_amount": 33.64
     },
     {
-      "search": "Lavado Alta Pressão Portátil Recarregável Sem Fio Bivolt",
-      "link": "https://meli.la/19ErgKc",
-      "price": 105.99,
-      "original_price": 121.89,
-      "discount": 13,
-      "pix_price": 95.39,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2236.0,
+      "original_price": 2599.0,
+      "discount": 14,
+      "pix_price": 2012.4,
+      "installments_qty": 12,
+      "installments_amount": 214.95
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
@@ -110,16 +120,6 @@
       "pix_price": 395.91,
       "installments_qty": 12,
       "installments_amount": 42.54
-    },
-    {
-      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
-      "link": "https://meli.la/1RuihHY",
-      "price": 314.91,
-      "original_price": 349.9,
-      "discount": 10,
-      "pix_price": 283.42,
-      "installments_qty": 12,
-      "installments_amount": 30.81
     }
   ]
 }
