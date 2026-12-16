@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:06:44.841260+00:00",
+  "updated": "2026-12-16T09:42:54.690241+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -14,10 +14,10 @@
     {
       "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 68.99,
+      "price": 78.9,
       "original_price": 159.9,
-      "discount": 57,
-      "pix_price": 62.09,
+      "discount": 51,
+      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -72,16 +72,6 @@
       "installments_amount": 24.73
     },
     {
-      "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
-      "link": "https://meli.la/1RuihHY",
-      "price": 299.13,
-      "original_price": 439.9,
-      "discount": 32,
-      "pix_price": 269.22,
-      "installments_qty": 12,
-      "installments_amount": 29.26
-    },
-    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
       "price": 2249.0,
@@ -112,14 +102,24 @@
       "installments_amount": 0
     },
     {
+      "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
+      "link": "https://meli.la/1RuihHY",
+      "price": 439.9,
+      "original_price": 505.88,
+      "discount": 13,
+      "pix_price": 395.91,
+      "installments_qty": 12,
+      "installments_amount": 42.54
+    },
+    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "price": 349.9,
-      "original_price": 402.38,
-      "discount": 13,
-      "pix_price": 314.91,
+      "price": 314.91,
+      "original_price": 349.9,
+      "discount": 10,
+      "pix_price": 283.42,
       "installments_qty": 12,
-      "installments_amount": 34.23
+      "installments_amount": 30.81
     }
   ]
 }
