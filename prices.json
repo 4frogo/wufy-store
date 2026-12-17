@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:58:06.602279+00:00",
+  "updated": "2026-12-17T20:15:34.150766+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -68,8 +68,8 @@
       "original_price": 279.0,
       "discount": 38,
       "pix_price": 155.68,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "installments_qty": 12,
+      "installments_amount": 17.09
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -80,6 +80,16 @@
       "pix_price": 224.82,
       "installments_qty": 12,
       "installments_amount": 24.73
+    },
+    {
+      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
+      "link": "https://meli.la/1RuihHY",
+      "price": 279.92,
+      "original_price": 349.9,
+      "discount": 20,
+      "pix_price": 251.93,
+      "installments_qty": 12,
+      "installments_amount": 27.38
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
@@ -100,16 +110,6 @@
       "pix_price": 1948.5,
       "installments_qty": 12,
       "installments_amount": 208.1
-    },
-    {
-      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
-      "link": "https://meli.la/1RuihHY",
-      "price": 343.91,
-      "original_price": 399.9,
-      "discount": 14,
-      "pix_price": 309.52,
-      "installments_qty": 12,
-      "installments_amount": 33.64
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
