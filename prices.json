@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:46:48.750620+00:00",
+  "updated": "2026-12-17T01:17:17.678535+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -28,16 +28,6 @@
       "original_price": 206.9,
       "discount": 48,
       "pix_price": 97.11,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 42.75,
-      "original_price": 78.9,
-      "discount": 46,
-      "pix_price": 38.48,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -102,14 +92,14 @@
       "installments_amount": 33.64
     },
     {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2236.0,
-      "original_price": 2599.0,
-      "discount": 14,
-      "pix_price": 2012.4,
-      "installments_qty": 12,
-      "installments_amount": 214.95
+      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 41.99,
+      "original_price": 48.29,
+      "discount": 13,
+      "pix_price": 37.79,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
@@ -120,6 +110,16 @@
       "pix_price": 395.91,
       "installments_qty": 12,
       "installments_amount": 42.54
+    },
+    {
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2250.0,
+      "original_price": 2587.5,
+      "discount": 13,
+      "pix_price": 2025.0,
+      "installments_qty": 12,
+      "installments_amount": 216.26
     }
   ]
 }
