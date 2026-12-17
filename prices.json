@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:00:14.986308+00:00",
+  "updated": "2026-12-17T14:58:06.602279+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -8,6 +8,16 @@
       "original_price": 349.9,
       "discount": 61,
       "pix_price": 123.21,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+      "link": "https://meli.la/2LMdTFf",
+      "price": 78.9,
+      "original_price": 159.9,
+      "discount": 51,
+      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -42,6 +52,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 206.08,
+      "original_price": 349.9,
+      "discount": 41,
+      "pix_price": 185.47,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
       "link": "https://meli.la/19ErgKc",
       "price": 172.98,
@@ -50,16 +70,6 @@
       "pix_price": 155.68,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 239.99,
-      "original_price": 365.99,
-      "discount": 34,
-      "pix_price": 215.99,
-      "installments_qty": 12,
-      "installments_amount": 23.76
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -100,16 +110,6 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
-    },
-    {
-      "search": "Whey Protein 3w 2kg Apollo Nutrition Venti-turbo Concentrado Leite",
-      "link": "https://meli.la/2LMdTFf",
-      "price": 189.9,
-      "original_price": 218.38,
-      "discount": 13,
-      "pix_price": 170.91,
-      "installments_qty": 12,
-      "installments_amount": 18.8
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
