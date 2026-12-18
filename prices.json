@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T14:39:05.257841+00:00",
+  "updated": "2026-12-18T20:17:51.921813+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 136.9,
+      "price": 136.0,
       "original_price": 349.9,
       "discount": 61,
-      "pix_price": 123.21,
+      "pix_price": 122.4,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -32,7 +32,7 @@
       "installments_amount": 0
     },
     {
-      "search": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor",
+      "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
       "link": "https://meli.la/25unFmR",
       "price": 42.75,
       "original_price": 78.9,
@@ -62,16 +62,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
-      "link": "https://meli.la/19ErgKc",
-      "price": 172.98,
-      "original_price": 279.0,
-      "discount": 38,
-      "pix_price": 155.68,
-      "installments_qty": 12,
-      "installments_amount": 17.09
-    },
-    {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
       "price": 249.8,
@@ -80,6 +70,16 @@
       "pix_price": 224.82,
       "installments_qty": 12,
       "installments_amount": 24.73
+    },
+    {
+      "search": "Lava Jato Portátil Sem Fio Com 2 Baterias Maleta Para Carro Preto 48v",
+      "link": "https://meli.la/19ErgKc",
+      "price": 126.39,
+      "original_price": 169.0,
+      "discount": 25,
+      "pix_price": 113.75,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
