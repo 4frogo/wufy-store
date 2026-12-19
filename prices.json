@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:17:51.921813+00:00",
+  "updated": "2026-12-19T01:00:42.015850+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -52,16 +52,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 206.08,
-      "original_price": 349.9,
-      "discount": 41,
-      "pix_price": 185.47,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
       "price": 249.8,
@@ -94,12 +84,12 @@
     {
       "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
       "link": "https://meli.la/2u6hu7K",
-      "price": 2165.0,
+      "price": 1967.0,
       "original_price": 2599.0,
-      "discount": 17,
-      "pix_price": 1948.5,
+      "discount": 24,
+      "pix_price": 1770.3,
       "installments_qty": 12,
-      "installments_amount": 208.1
+      "installments_amount": 189.1
     },
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
@@ -110,6 +100,16 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
+    },
+    {
+      "search": "Projetor Unic Uc28 Full Hd 1080p Wifi Hdmi Preto 127/220v",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 172.0,
+      "original_price": 197.8,
+      "discount": 13,
+      "pix_price": 154.8,
+      "installments_qty": 12,
+      "installments_amount": 17.0
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
