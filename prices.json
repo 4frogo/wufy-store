@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19T01:00:42.015850+00:00",
+  "updated": "2026-12-19T07:21:34.695609+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 136.0,
+      "price": 136.9,
       "original_price": 349.9,
       "discount": 61,
-      "pix_price": 122.4,
+      "pix_price": 123.21,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -52,6 +52,26 @@
       "installments_amount": 0
     },
     {
+      "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
+      "link": "https://meli.la/1yBfiUy",
+      "price": 206.08,
+      "original_price": 349.9,
+      "discount": 41,
+      "pix_price": 185.47,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
+      "link": "https://meli.la/19ErgKc",
+      "price": 172.98,
+      "original_price": 279.0,
+      "discount": 38,
+      "pix_price": 155.68,
+      "installments_qty": 12,
+      "installments_amount": 17.09
+    },
+    {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
       "price": 249.8,
@@ -60,16 +80,6 @@
       "pix_price": 224.82,
       "installments_qty": 12,
       "installments_amount": 24.73
-    },
-    {
-      "search": "Lava Jato Portátil Sem Fio Com 2 Baterias Maleta Para Carro Preto 48v",
-      "link": "https://meli.la/19ErgKc",
-      "price": 126.39,
-      "original_price": 169.0,
-      "discount": 25,
-      "pix_price": 113.75,
-      "installments_qty": 0,
-      "installments_amount": 0
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
@@ -100,16 +110,6 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
-    },
-    {
-      "search": "Projetor Unic Uc28 Full Hd 1080p Wifi Hdmi Preto 127/220v",
-      "link": "https://meli.la/1yBfiUy",
-      "price": 172.0,
-      "original_price": 197.8,
-      "discount": 13,
-      "pix_price": 154.8,
-      "installments_qty": 12,
-      "installments_amount": 17.0
     },
     {
       "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
