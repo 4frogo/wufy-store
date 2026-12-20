@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:08:36.765915+00:00",
+  "updated": "2026-12-20T00:23:03.273862+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -22,22 +22,22 @@
       "installments_amount": 0
     },
     {
-      "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 42.0,
-      "original_price": 85.42,
-      "discount": 51,
-      "pix_price": 37.8,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
       "link": "https://meli.la/19ErgKc",
       "price": 107.9,
       "original_price": 206.9,
       "discount": 48,
       "pix_price": 97.11,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 42.75,
+      "original_price": 78.9,
+      "discount": 46,
+      "pix_price": 38.48,
       "installments_qty": 0,
       "installments_amount": 0
     },
