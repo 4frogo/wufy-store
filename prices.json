@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:14:54.424954+00:00",
+  "updated": "2026-12-20T23:02:09.027115+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -102,6 +102,16 @@
       "installments_amount": 188.97
     },
     {
+      "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
+      "link": "https://meli.la/1RuihHY",
+      "price": 312.75,
+      "original_price": 369.9,
+      "discount": 15,
+      "pix_price": 281.48,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 343.91,
@@ -110,16 +120,6 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
-    },
-    {
-      "search": "Bota Bull Terrier Sparks Masculina Couro Original Trilha It.",
-      "link": "https://meli.la/1RuihHY",
-      "price": 439.9,
-      "original_price": 505.88,
-      "discount": 13,
-      "pix_price": 395.91,
-      "installments_qty": 12,
-      "installments_amount": 42.54
     }
   ]
 }
