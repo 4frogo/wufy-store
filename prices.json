@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:39:34.594744+00:00",
+  "updated": "2026-12-21T11:28:38.827065+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -42,6 +42,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 99.9,
+      "original_price": 179.84,
+      "discount": 44,
+      "pix_price": 89.91,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
       "link": "https://meli.la/1yBfiUy",
       "price": 206.08,
@@ -54,12 +64,12 @@
     {
       "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
       "link": "https://meli.la/19ErgKc",
-      "price": 181.35,
+      "price": 172.98,
       "original_price": 279.0,
-      "discount": 35,
-      "pix_price": 163.22,
+      "discount": 38,
+      "pix_price": 155.68,
       "installments_qty": 12,
-      "installments_amount": 17.95
+      "installments_amount": 17.09
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -110,16 +120,6 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
-    },
-    {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 101.97,
-      "original_price": 117.27,
-      "discount": 13,
-      "pix_price": 91.77,
-      "installments_qty": 0,
-      "installments_amount": 0
     }
   ]
 }
