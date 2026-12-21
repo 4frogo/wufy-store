@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:02:09.027115+00:00",
+  "updated": "2026-12-21T03:39:34.594744+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -22,16 +22,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
-      "link": "https://meli.la/19ErgKc",
-      "price": 107.9,
-      "original_price": 206.9,
-      "discount": 48,
-      "pix_price": 97.11,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
       "link": "https://meli.la/25unFmR",
       "price": 42.75,
@@ -42,12 +32,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 99.9,
-      "original_price": 179.84,
+      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
+      "link": "https://meli.la/19ErgKc",
+      "price": 114.9,
+      "original_price": 206.9,
       "discount": 44,
-      "pix_price": 89.91,
+      "pix_price": 103.41,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -94,12 +84,12 @@
     {
       "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
       "link": "https://meli.la/2u6hu7K",
-      "price": 1966.0,
+      "price": 1943.0,
       "original_price": 2599.0,
-      "discount": 24,
-      "pix_price": 1769.4,
+      "discount": 25,
+      "pix_price": 1748.7,
       "installments_qty": 12,
-      "installments_amount": 188.97
+      "installments_amount": 186.8
     },
     {
       "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
@@ -120,6 +110,16 @@
       "pix_price": 309.52,
       "installments_qty": 12,
       "installments_amount": 33.64
+    },
+    {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 101.97,
+      "original_price": 117.27,
+      "discount": 13,
+      "pix_price": 91.77,
+      "installments_qty": 0,
+      "installments_amount": 0
     }
   ]
 }
