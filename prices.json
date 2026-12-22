@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:43:24.216673+00:00",
+  "updated": "2026-12-22T03:00:19.616104+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -54,12 +54,12 @@
     {
       "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
       "link": "https://meli.la/1yBfiUy",
-      "price": 206.08,
+      "price": 216.93,
       "original_price": 349.9,
-      "discount": 41,
-      "pix_price": 185.47,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "discount": 38,
+      "pix_price": 195.24,
+      "installments_qty": 12,
+      "installments_amount": 21.47
     },
     {
       "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
