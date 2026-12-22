@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:00:19.616104+00:00",
+  "updated": "2026-12-22T10:59:28.658398+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -54,12 +54,12 @@
     {
       "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
       "link": "https://meli.la/1yBfiUy",
-      "price": 216.93,
+      "price": 206.08,
       "original_price": 349.9,
-      "discount": 38,
-      "pix_price": 195.24,
-      "installments_qty": 12,
-      "installments_amount": 21.47
+      "discount": 41,
+      "pix_price": 185.47,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Lavadora Portátil Sem Fio Rubrox 300w 2 Baterias Maleta",
@@ -94,32 +94,32 @@
     {
       "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
       "link": "https://meli.la/2u6hu7K",
-      "price": 2269.0,
-      "original_price": 2999.0,
-      "discount": 24,
-      "pix_price": 2042.1,
+      "price": 2069.0,
+      "original_price": 2565.0,
+      "discount": 19,
+      "pix_price": 1862.1,
       "installments_qty": 12,
-      "installments_amount": 218.18
+      "installments_amount": 198.95
     },
     {
       "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
       "link": "https://meli.la/1RuihHY",
-      "price": 312.75,
+      "price": 309.9,
       "original_price": 369.9,
-      "discount": 15,
-      "pix_price": 281.48,
+      "discount": 16,
+      "pix_price": 278.91,
       "installments_qty": 0,
       "installments_amount": 0
     },
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
-      "price": 343.91,
+      "price": 340.91,
       "original_price": 399.9,
-      "discount": 14,
-      "pix_price": 309.52,
-      "installments_qty": 12,
-      "installments_amount": 33.64
+      "discount": 15,
+      "pix_price": 306.82,
+      "installments_qty": 0,
+      "installments_amount": 0
     }
   ]
 }
