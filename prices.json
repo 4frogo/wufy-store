@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:08:23.929799+00:00",
+  "updated": "2026-12-23T08:13:42.284688+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -14,10 +14,20 @@
     {
       "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 68.99,
+      "price": 78.9,
       "original_price": 159.9,
-      "discount": 57,
-      "pix_price": 62.09,
+      "discount": 51,
+      "pix_price": 71.01,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
+      "link": "https://meli.la/19ErgKc",
+      "price": 106.08,
+      "original_price": 208.0,
+      "discount": 49,
+      "pix_price": 95.47,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -68,18 +78,8 @@
       "original_price": 365.9,
       "discount": 32,
       "pix_price": 224.82,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
-      "link": "https://meli.la/19ErgKc",
-      "price": 128.0,
-      "original_price": 188.0,
-      "discount": 32,
-      "pix_price": 115.2,
-      "installments_qty": 0,
-      "installments_amount": 0
+      "installments_qty": 12,
+      "installments_amount": 24.73
     },
     {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
@@ -90,16 +90,6 @@
       "pix_price": 2024.1,
       "installments_qty": 12,
       "installments_amount": 216.25
-    },
-    {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2069.0,
-      "original_price": 2565.0,
-      "discount": 19,
-      "pix_price": 1862.1,
-      "installments_qty": 12,
-      "installments_amount": 198.95
     },
     {
       "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
@@ -120,6 +110,16 @@
       "pix_price": 306.82,
       "installments_qty": 0,
       "installments_amount": 0
+    },
+    {
+      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2299.0,
+      "original_price": 2643.85,
+      "discount": 13,
+      "pix_price": 2069.1,
+      "installments_qty": 12,
+      "installments_amount": 220.97
     }
   ]
 }
