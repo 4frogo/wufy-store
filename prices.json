@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:40:42.958862+00:00",
+  "updated": "2026-12-23T00:08:23.929799+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -68,8 +68,8 @@
       "original_price": 365.9,
       "discount": 32,
       "pix_price": 224.82,
-      "installments_qty": 12,
-      "installments_amount": 24.73
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
