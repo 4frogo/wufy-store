@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:13:42.284688+00:00",
+  "updated": "2026-12-23T17:00:42.796573+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -22,12 +22,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
+      "search": "Lavadora A Jato De Alta Pressão Portátil Recarregável 2 Bate Preto 127/220v",
       "link": "https://meli.la/19ErgKc",
-      "price": 106.08,
-      "original_price": 208.0,
-      "discount": 49,
-      "pix_price": 95.47,
+      "price": 106.44,
+      "original_price": 197.12,
+      "discount": 46,
+      "pix_price": 95.8,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -92,6 +92,16 @@
       "installments_amount": 216.25
     },
     {
+      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2069.0,
+      "original_price": 2565.0,
+      "discount": 19,
+      "pix_price": 1862.1,
+      "installments_qty": 12,
+      "installments_amount": 198.95
+    },
+    {
       "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
       "link": "https://meli.la/1RuihHY",
       "price": 309.9,
@@ -110,16 +120,6 @@
       "pix_price": 306.82,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2299.0,
-      "original_price": 2643.85,
-      "discount": 13,
-      "pix_price": 2069.1,
-      "installments_qty": 12,
-      "installments_amount": 220.97
     }
   ]
 }
