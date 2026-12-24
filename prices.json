@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:46:42.507346+00:00",
+  "updated": "2026-12-24T23:54:03.810460+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -52,12 +52,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Projetor HY320 390 ANSI Full HD WiFi 6 4K Android Bluetooth 150 Polegadas HDMI USB Controle Remoto Bivolt Portátil Smart TV Cinema em Casa Filmes Séries Jogos Som Integrado Streaming Multimídia",
+      "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
       "link": "https://meli.la/1yBfiUy",
-      "price": 206.08,
-      "original_price": 349.9,
-      "discount": 41,
-      "pix_price": 185.47,
+      "price": 208.9,
+      "original_price": 365.99,
+      "discount": 43,
+      "pix_price": 188.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -70,6 +70,16 @@
       "pix_price": 115.2,
       "installments_qty": 0,
       "installments_amount": 0
+    },
+    {
+      "search": "Bota Columbia Crestwood Waterproof Masculina Trilha Trekking Verde 40 Br",
+      "link": "https://meli.la/1RuihHY",
+      "price": 727.0,
+      "original_price": 1099.0,
+      "discount": 34,
+      "pix_price": 654.3,
+      "installments_qty": 12,
+      "installments_amount": 70.3
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -100,16 +110,6 @@
       "pix_price": 2042.1,
       "installments_qty": 12,
       "installments_amount": 218.18
-    },
-    {
-      "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
-      "link": "https://meli.la/1RuihHY",
-      "price": 309.9,
-      "original_price": 369.9,
-      "discount": 16,
-      "pix_price": 278.91,
-      "installments_qty": 0,
-      "installments_amount": 0
     },
     {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
