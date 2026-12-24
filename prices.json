@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:06:38.691560+00:00",
+  "updated": "2026-12-24T19:46:42.507346+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -22,12 +22,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
+      "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
       "link": "https://meli.la/25unFmR",
-      "price": 42.0,
-      "original_price": 85.42,
-      "discount": 51,
-      "pix_price": 37.8,
+      "price": 43.49,
+      "original_price": 78.9,
+      "discount": 45,
+      "pix_price": 39.14,
       "installments_qty": 0,
       "installments_amount": 0
     },
