@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:54:03.810460+00:00",
+  "updated": "2026-12-25T04:16:15.513545+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -22,22 +22,22 @@
       "installments_amount": 0
     },
     {
+      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
+      "link": "https://meli.la/19ErgKc",
+      "price": 109.42,
+      "original_price": 208.0,
+      "discount": 47,
+      "pix_price": 98.48,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
       "link": "https://meli.la/25unFmR",
       "price": 43.49,
       "original_price": 78.9,
       "discount": 45,
       "pix_price": 39.14,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
-      "link": "https://meli.la/19ErgKc",
-      "price": 114.9,
-      "original_price": 206.9,
-      "discount": 44,
-      "pix_price": 103.41,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -60,26 +60,6 @@
       "pix_price": 188.01,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
-      "link": "https://meli.la/19ErgKc",
-      "price": 128.0,
-      "original_price": 208.0,
-      "discount": 38,
-      "pix_price": 115.2,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Bota Columbia Crestwood Waterproof Masculina Trilha Trekking Verde 40 Br",
-      "link": "https://meli.la/1RuihHY",
-      "price": 727.0,
-      "original_price": 1099.0,
-      "discount": 34,
-      "pix_price": 654.3,
-      "installments_qty": 12,
-      "installments_amount": 70.3
     },
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
@@ -112,6 +92,16 @@
       "installments_amount": 218.18
     },
     {
+      "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
+      "link": "https://meli.la/1RuihHY",
+      "price": 309.9,
+      "original_price": 369.9,
+      "discount": 16,
+      "pix_price": 278.91,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 340.91,
@@ -120,6 +110,16 @@
       "pix_price": 306.82,
       "installments_qty": 0,
       "installments_amount": 0
+    },
+    {
+      "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta Preto 127/220v",
+      "link": "https://meli.la/19ErgKc",
+      "price": 206.9,
+      "original_price": 237.94,
+      "discount": 13,
+      "pix_price": 186.21,
+      "installments_qty": 12,
+      "installments_amount": 20.48
     }
   ]
 }
