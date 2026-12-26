@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:37:26.275868+00:00",
+  "updated": "2026-12-26T23:20:17.016115+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -18,26 +18,6 @@
       "original_price": 159.9,
       "discount": 57,
       "pix_price": 62.09,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
-      "link": "https://meli.la/19ErgKc",
-      "price": 109.42,
-      "original_price": 208.0,
-      "discount": 47,
-      "pix_price": 98.48,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 43.49,
-      "original_price": 78.9,
-      "discount": 45,
-      "pix_price": 39.14,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -82,6 +62,16 @@
       "installments_amount": 24.74
     },
     {
+      "search": "Lavadora De Alta Pressão Vap Portátil Sem Fio Bateria Lava Jato Elétrica Recarregável P/ Lavar Carro Moto Quintal C/ 2 Baterias Quicko Bico Mangueira Dispenser De Sabão Lavadora Alta Pressao Portátil",
+      "link": "https://meli.la/19ErgKc",
+      "price": 118.6,
+      "original_price": 168.0,
+      "discount": 29,
+      "pix_price": 106.74,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
       "price": 2249.0,
@@ -118,6 +108,16 @@
       "original_price": 399.9,
       "discount": 15,
       "pix_price": 306.82,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Max Titanium 300g Monohidratada Pura Sem Sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 41.99,
+      "original_price": 48.29,
+      "discount": 13,
+      "pix_price": 37.79,
       "installments_qty": 0,
       "installments_amount": 0
     }
