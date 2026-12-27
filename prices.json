@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:20:17.016115+00:00",
+  "updated": "2026-12-27T03:54:57.954749+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -14,10 +14,10 @@
     {
       "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
       "link": "https://meli.la/2LMdTFf",
-      "price": 68.99,
+      "price": 78.9,
       "original_price": 159.9,
-      "discount": 57,
-      "pix_price": 62.09,
+      "discount": 51,
+      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
