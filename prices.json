@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:14:07.937725+00:00",
+  "updated": "2026-12-28T20:34:47.653076+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -42,16 +42,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 99.9,
-      "original_price": 179.84,
-      "discount": 44,
-      "pix_price": 89.91,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
       "link": "https://meli.la/1yBfiUy",
       "price": 208.9,
@@ -64,12 +54,12 @@
     {
       "search": "Projetor HY320 Davely Smart TV Android WiFi 6 390 ANSI Lumens Full HD Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini",
       "link": "https://meli.la/1yBfiUy",
-      "price": 249.9,
+      "price": 227.41,
       "original_price": 365.9,
-      "discount": 32,
-      "pix_price": 224.91,
-      "installments_qty": 12,
-      "installments_amount": 24.74
+      "discount": 38,
+      "pix_price": 204.67,
+      "installments_qty": 0,
+      "installments_amount": 0
     },
     {
       "search": "Lavadora De Alta Pressão Vap Portátil Sem Fio Bateria Lava Jato Elétrica Recarregável P/ Lavar Carro Moto Quintal C/ 2 Baterias Quicko Bico Mangueira Dispenser De Sabão Lavadora Alta Pressao Portátil",
@@ -118,6 +108,16 @@
       "original_price": 399.9,
       "discount": 15,
       "pix_price": 306.82,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 93.2,
+      "original_price": 107.18,
+      "discount": 13,
+      "pix_price": 83.88,
       "installments_qty": 0,
       "installments_amount": 0
     }
