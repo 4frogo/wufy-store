@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:26:43.440966+00:00",
+  "updated": "2026-12-29T22:00:49.498144+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -12,22 +12,22 @@
       "installments_amount": 0
     },
     {
+      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+      "link": "https://meli.la/2LMdTFf",
+      "price": 68.99,
+      "original_price": 159.9,
+      "discount": 57,
+      "pix_price": 62.09,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
       "link": "https://meli.la/25unFmR",
       "price": 39.37,
       "original_price": 85.42,
       "discount": 54,
       "pix_price": 35.43,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-      "link": "https://meli.la/2LMdTFf",
-      "price": 78.9,
-      "original_price": 159.9,
-      "discount": 51,
-      "pix_price": 71.01,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -72,6 +72,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2110.0,
+      "original_price": 2999.0,
+      "discount": 30,
+      "pix_price": 1899.0,
+      "installments_qty": 12,
+      "installments_amount": 202.81
+    },
+    {
       "search": "Lavadora De Alta Pressão Vap Portátil Sem Fio Bateria Lava Jato Elétrica Recarregável P/ Lavar Carro Moto Quintal C/ 2 Baterias Quicko Bico Mangueira Dispenser De Sabão Lavadora Alta Pressao Portátil",
       "link": "https://meli.la/19ErgKc",
       "price": 118.6,
@@ -110,16 +120,6 @@
       "pix_price": 278.91,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 1830.0,
-      "original_price": 2104.5,
-      "discount": 13,
-      "pix_price": 1647.0,
-      "installments_qty": 12,
-      "installments_amount": 175.89
     }
   ]
 }
