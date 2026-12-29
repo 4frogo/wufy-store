@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:07:54.678070+00:00",
+  "updated": "2026-12-29T14:26:43.440966+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -12,12 +12,12 @@
       "installments_amount": 0
     },
     {
-      "search": "Lavadora De Alta Pressão Vap Portátil Sem Fio Bateria Lava Jato Elétrica Recarregável P/ Lavar Carro Moto Quintal C/ 2 Baterias Quicko Bico Mangueira Dispenser De Sabão Lavadora Alta Pressao Portátil",
-      "link": "https://meli.la/19ErgKc",
-      "price": 94.9,
-      "original_price": 199.0,
-      "discount": 52,
-      "pix_price": 85.41,
+      "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 39.37,
+      "original_price": 85.42,
+      "discount": 54,
+      "pix_price": 35.43,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -72,6 +72,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Lavadora De Alta Pressão Vap Portátil Sem Fio Bateria Lava Jato Elétrica Recarregável P/ Lavar Carro Moto Quintal C/ 2 Baterias Quicko Bico Mangueira Dispenser De Sabão Lavadora Alta Pressao Portátil",
+      "link": "https://meli.la/19ErgKc",
+      "price": 118.6,
+      "original_price": 168.0,
+      "discount": 29,
+      "pix_price": 106.74,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
       "price": 2249.0,
@@ -110,16 +120,6 @@
       "pix_price": 1647.0,
       "installments_qty": 12,
       "installments_amount": 175.89
-    },
-    {
-      "search": "Glutamina 100% Pura Em Pó Glutamineft Featmed 150g 30 Doses",
-      "link": "https://meli.la/25unFmR",
-      "price": 47.4,
-      "original_price": 49.9,
-      "discount": 5,
-      "pix_price": 42.66,
-      "installments_qty": 0,
-      "installments_amount": 0
     }
   ]
 }
