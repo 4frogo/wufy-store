@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:54:24.923390+00:00",
+  "updated": "2026-12-31T17:41:35.969404+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -82,6 +82,26 @@
       "installments_amount": 0
     },
     {
+      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 2110.0,
+      "original_price": 2999.0,
+      "discount": 30,
+      "pix_price": 1899.0,
+      "installments_qty": 12,
+      "installments_amount": 202.81
+    },
+    {
+      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
+      "link": "https://meli.la/1RuihHY",
+      "price": 286.99,
+      "original_price": 399.9,
+      "discount": 28,
+      "pix_price": 258.29,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Smart Tv Aoc Led 50\" 4k Wi-fi Roku Tv 50U7045/78G",
       "link": "https://meli.la/2u6hu7K",
       "price": 2249.0,
@@ -92,34 +112,14 @@
       "installments_amount": 216.25
     },
     {
-      "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
-      "link": "https://meli.la/1RuihHY",
-      "price": 304.92,
-      "original_price": 399.9,
-      "discount": 24,
-      "pix_price": 274.43,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Bota Adventure Bull Terrier Couro Masculina Resistente Macia",
       "link": "https://meli.la/1RuihHY",
-      "price": 309.9,
+      "price": 282.05,
       "original_price": 369.9,
-      "discount": 16,
-      "pix_price": 278.91,
+      "discount": 24,
+      "pix_price": 253.85,
       "installments_qty": 0,
       "installments_amount": 0
-    },
-    {
-      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 1849.0,
-      "original_price": 2126.35,
-      "discount": 13,
-      "pix_price": 1664.1,
-      "installments_qty": 12,
-      "installments_amount": 177.81
     }
   ]
 }
