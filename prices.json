@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:41:35.969404+00:00",
+  "updated": "2026-12-31T23:04:21.484528+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -32,6 +32,16 @@
       "installments_amount": 0
     },
     {
+      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
+      "link": "https://meli.la/19ErgKc",
+      "price": 112.32,
+      "original_price": 208.0,
+      "discount": 46,
+      "pix_price": 101.09,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
       "search": "Lavadora Lava Jato Portátil Pressão 2 Baterias + Maleta",
       "link": "https://meli.la/19ErgKc",
       "price": 114.9,
@@ -48,16 +58,6 @@
       "original_price": 365.99,
       "discount": 43,
       "pix_price": 188.01,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Lava Jato Portátil Sem Fio 48V, Pistola Lavadora Alta Pressão com 2 Baterias, Maleta e Acessórios, Limpeza Carro, Jardim",
-      "link": "https://meli.la/19ErgKc",
-      "price": 118.0,
-      "original_price": 208.0,
-      "discount": 43,
-      "pix_price": 106.2,
       "installments_qty": 0,
       "installments_amount": 0
     },
