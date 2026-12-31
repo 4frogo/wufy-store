@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:51:13.771954+00:00",
+  "updated": "2026-12-31T08:54:24.923390+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -42,16 +42,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-      "link": "https://meli.la/25unFmR",
-      "price": 99.9,
-      "original_price": 179.84,
-      "discount": 44,
-      "pix_price": 89.91,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
       "search": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
       "link": "https://meli.la/1yBfiUy",
       "price": 208.9,
@@ -78,6 +68,16 @@
       "original_price": 365.9,
       "discount": 39,
       "pix_price": 202.42,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
+      "link": "https://meli.la/25unFmR",
+      "price": 119.89,
+      "original_price": 179.84,
+      "discount": 33,
+      "pix_price": 107.9,
       "installments_qty": 0,
       "installments_amount": 0
     },
