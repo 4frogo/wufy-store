@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:24:13.277401+00:00",
+  "updated": "2027-01-02T11:03:04.630309+00:00",
   "prices": [
     {
       "search": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -8,6 +8,16 @@
       "original_price": 349.9,
       "discount": 61,
       "pix_price": 123.21,
+      "installments_qty": 0,
+      "installments_amount": 0
+    },
+    {
+      "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
+      "link": "https://meli.la/25unFmR",
+      "price": 39.3,
+      "original_price": 85.42,
+      "discount": 54,
+      "pix_price": 35.37,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -28,16 +38,6 @@
       "original_price": 159.9,
       "discount": 51,
       "pix_price": 71.01,
-      "installments_qty": 0,
-      "installments_amount": 0
-    },
-    {
-      "search": "Creatina Monohidratada Pura 300g Suplemento Alimentar Sem Sabor",
-      "link": "https://meli.la/25unFmR",
-      "price": 43.37,
-      "original_price": 85.42,
-      "discount": 49,
-      "pix_price": 39.03,
       "installments_qty": 0,
       "installments_amount": 0
     },
@@ -82,16 +82,6 @@
       "installments_amount": 0
     },
     {
-      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
-      "link": "https://meli.la/2u6hu7K",
-      "price": 2110.0,
-      "original_price": 2999.0,
-      "discount": 30,
-      "pix_price": 1899.0,
-      "installments_qty": 12,
-      "installments_amount": 202.81
-    },
-    {
       "search": "Bota Bull Terrier Bruce Masculina Original Couro Resistente",
       "link": "https://meli.la/1RuihHY",
       "price": 286.99,
@@ -120,6 +110,16 @@
       "pix_price": 267.21,
       "installments_qty": 0,
       "installments_amount": 0
+    },
+    {
+      "search": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "link": "https://meli.la/2u6hu7K",
+      "price": 1999.0,
+      "original_price": 2298.85,
+      "discount": 13,
+      "pix_price": 1799.1,
+      "installments_qty": 12,
+      "installments_amount": 192.22
     }
   ]
 }
